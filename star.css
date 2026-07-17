@@ -1,0 +1,48 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 50px;
+}
+
+/* 六角星容器 */
+.hexagram {
+    position: relative;
+    width: 200px;
+    height: 200px;
+}
+
+/* 六角星由两个等边三角形组成 */
+.triangle-up,
+.triangle-down {
+    position: absolute;
+    width: 0;
+    height: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* 向上的三角形 */
+.triangle-up {
+    border-left: 100px solid transparent;
+    border-right: 100px solid transparent;
+    border-bottom: 173px solid #ffd700;
+    top: 0;
+}
+
+/* 向下的三角形 */
+.triangle-down {
+    border-left: 100px solid transparent;
+    border-right: 100px solid transparent;
+    border-top: 173px solid #ffd700;
+    bottom: 0;
+}

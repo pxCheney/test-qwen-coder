@@ -1,0 +1,41 @@
+/* 六角星样式 */
+.hexagram {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    margin: 50px auto;
+}
+
+.hexagram::before,
+.hexagram::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+}
+
+/* 向上的三角形 */
+.hexagram::before {
+    border-bottom: 86.6px solid #ffd700;
+    top: 0;
+    left: 0;
+}
+
+/* 向下的三角形 */
+.hexagram::after {
+    border-top: 86.6px solid #ffd700;
+    bottom: 0;
+    left: 0;
+}
+
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 50px;
+}
+
+h1 {
+    color: #333;
+}
